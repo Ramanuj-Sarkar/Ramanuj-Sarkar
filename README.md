@@ -91,11 +91,12 @@ Currently shipping AI tools used in real clinical and enterprise environments wh
 
 | Project | Description |
 |---|---|
-| [Agentic-ResearchPaperChatbot](https://github.com/Ramanuj-Sarkar/Agentic-ResearchPaperChatbot) | Agentic AI system combining automated document parsing with a conversational chatbot powered by Amazon Bedrock |
-| [document-intelligence-project](https://github.com/Ramanuj-Sarkar/document-intelligence-project) | RAG-based Q&A system that ingests questions via Streamlit and retrieves answers from documents using LangChain and Pinecone |
-| [mlops-experiment-tracker](https://github.com/Ramanuj-Sarkar/mlops-experiment-tracker) | Lightweight, dependency-free experiment tracking tool for Python — a minimal alternative to MLflow for fast iteration |
-| [batch_record_mvp](https://github.com/Ramanuj-Sarkar/batch_record_mvp) | Suite of MVPs for automated batch record analysis in clinical/regulated data environments |
-| [sentinelScan](https://github.com/Ramanuj-Sarkar/sentinelScan) | CNN-based crack detection systems (PyTorch/U-Net) with FastAPI inference pipelines and damage heatmap generation |
+| [llm-finetune-eval-harness](https://github.com/Ramanuj-Sarkar/llm-finetune-eval-harness) | LoRA fine-tune of Mistral-7B for clinical trial eligibility extraction. Inclusion-criterion F1 of 96.4% vs. 89.3% few-shot on 183 held-out examples (LLM-generated labels) |
+| [cross-data-searcher](https://github.com/Ramanuj-Sarkar/cross-data-searcher) | One search across imagery, DNA and single-cell RNA data, with an auditable agent. 0.99 recall@10 at 1.6 ms p50 on ~1M synthetic items |
+| [docsage](https://github.com/Ramanuj-Sarkar/docsage) | Agentic RAG documentation assistant with LangGraph, traced in LangSmith and Langfuse and tested with pytest |
+| [expkit](https://github.com/Ramanuj-Sarkar/expkit) | A/B testing, sequential testing, difference-in-differences and propensity matching built from scratch, compared against simulated ground truth |
+| [enterprise-knowledge-agent](https://github.com/Ramanuj-Sarkar/enterprise-knowledge-agent) | Agentic RAG over SEC 10-K filings with PySpark ingestion, Weaviate hybrid search and a FastAPI service |
+| [ml-model-monitor](https://github.com/Ramanuj-Sarkar/ml-model-monitor) | Drift monitoring for a credit-risk model with Evidently and MLflow, including automatic retraining on threshold breaches |
 
 ---
 
